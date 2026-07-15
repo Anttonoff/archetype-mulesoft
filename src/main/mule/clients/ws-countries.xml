@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:wsc="http://www.mulesoft.org/schema/mule/wsc" xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/wsc http://www.mulesoft.org/schema/mule/wsc/current/mule-wsc.xsd">
+	<sub-flow name="ws-countries-get-continents-by-name-sub-flow" doc:id="85107e4b-3f17-4e81-ae91-c690f44ff6b7" >
+		<wsc:consume doc:name="List Of Continents By Name" doc:id="af3d1d93-66ae-4e86-a9d3-481ec9dde8b8" config-ref="Web_Service_Consumer_Config" operation="ListOfContinentsByName"/>
+	</sub-flow>
+</mule>

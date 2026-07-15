@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd">
+	<sub-flow name="party-identity-validate-token-sub-flow" doc:id="872fadfa-0eaf-4edd-8fd3-5b95a0bd0013" >
+		<set-variable value='#[%dw 2.0&#10;output application/java&#10;---&#10;{&#10;	flow: "api-party-identity-validate-token-sub-flow",&#10;	retries: "0",&#10;	time: "0"&#10;}]' doc:name="Until Susccesful" doc:id="d003afb9-59c6-4cad-9d15-7979f8e1962c" variableName="untilSusccesful" />
+		<flow-ref doc:name="api-party-identity-validate-token-sub-flow" doc:id="7eb0564d-fb15-4e09-a5c1-9a57a6718010" name="try-common-sub-flow"/>
+	</sub-flow>
+</mule>
